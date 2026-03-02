@@ -1,0 +1,7 @@
+node_modules
+.next
+.env.local
+contracts/cache
+contracts/out
+tsconfig.tsbuildinfo
+env.local
